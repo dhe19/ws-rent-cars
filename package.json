@@ -1,0 +1,5 @@
+{
+  "name": "velaria-motor-club",
+  "private": true,
+  "engines": { "node": "22.x" }
+}
